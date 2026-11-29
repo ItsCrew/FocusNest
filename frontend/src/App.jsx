@@ -11,6 +11,7 @@ import Welcome from './Pages/Welcome'
 import SignIn from './Pages/SignIn'
 import { useTheme } from './Context/ThemeContext'
 import { Analytics } from '@vercel/analytics/react';
+import NotFound from './Pages/NotFound'
 
 const App = () => {
   const { bgType } = useTheme();
@@ -22,6 +23,7 @@ const App = () => {
         <Route path="/welcome" element={<Welcome />} />
         <Route path="/signin" element={<SignIn />} />
         <Route path="/login" element={<SignIn />} />
+        <Route path='*' element={<NotFound/>} />
         <Route element={<AppShell />}>
           <Route path='/home' element={<Home />} />
           <Route path='/tasks' element={<Tasks />} />
